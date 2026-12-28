@@ -11,7 +11,7 @@
 <br>
 
 [![Telegram](https://img.shields.io/badge/Telegram-15181F?style=flat-square&logo=telegram&logoColor=D2A876)](https://t.me/Zuhi4eek)
-[![Instagram](https://img.shields.io/badge/Instagram-15181F?style=flat-square&logo=instagram&logoColor=D2A876)](https://www.instagram.com/zuhi4eek/)
+[![Instagram](https://img.shields.io/badge/Instagram-15181F?style=flat-square&logo=instagram&logoColor=D2A876)](https://www.instagram.com/zk.o12/)
 [![Email](https://img.shields.io/badge/zuhi4eek@gmail.com-15181F?style=flat-square&logo=gmail&logoColor=D2A876)](mailto:zuhi4eek@gmail.com)
 
 </div>
@@ -89,7 +89,7 @@ Barcha kodlar [profilimdagi repozitoriyalarda](https://github.com/husanovzuhridd
 Loyiha, hamkorlik yoki savolingiz bo'lsa, yozing:
 
 - Telegram: [@Zuhi4eek](https://t.me/Zuhi4eek)
-- Instagram: [@zuhi4eek](https://www.instagram.com/zuhi4eek/)
+- Instagram: [@zk.o12](https://www.instagram.com/zk.o12/)
 - Email: [zuhi4eek@gmail.com](mailto:zuhi4eek@gmail.com)
 
 <div align="center">
